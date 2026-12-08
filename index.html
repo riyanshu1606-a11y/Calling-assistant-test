@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calling Assistant Test</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><div class="brand">CA<span>TEST</span></div><div class="tag">CALLING ASSISTANT ASSESSMENT</div></header>
+<main>
+<section id="setup" class="panel narrow">
+  <p class="eyebrow">ASSISTANT PORTAL</p><h1>Calling Assistant Test</h1><p class="muted">Enter your details to begin. Your test has a 30-minute time limit.</p>
+  <label>Your name<input id="candidateName" autocomplete="name" placeholder="Enter your full name"></label>
+  <label>Invitation code<input id="inviteCode" autocomplete="off" placeholder="Enter invitation code"></label>
+  <button id="startBtn" class="primary">Start test <span>→</span></button><p id="setupMsg" class="message"></p>
+</section>
+<section id="test" class="hidden">
+  <div class="testtop"><div><p class="eyebrow">YOUR ASSESSMENT</p><h1 id="welcome">Test</h1></div><div class="timer" id="timer">30:00</div></div>
+  <div class="progress"><div id="progressBar"></div></div><form id="answerForm"><div id="questions"></div><button class="primary submit" type="submit">Submit test</button><p class="muted small">When time runs out, the test will be submitted automatically.</p></form>
+</section>
+<section id="done" class="panel narrow hidden"><div class="success">✓</div><h1>Test submitted</h1><p class="muted">Your answers have been received. The admin will review them and publish your result.</p><p id="doneMsg" class="message"></p></section>
+<section id="adminLogin" class="panel narrow hidden"><p class="eyebrow">ADMIN ACCESS</p><h1>Admin login</h1><label>Email<input id="adminEmail" type="email" placeholder="Admin email"></label><label>Password<input id="adminPassword" type="password" placeholder="Password"></label><button id="loginBtn" class="primary">Sign in</button><p id="loginMsg" class="message"></p></section>
+<section id="admin" class="hidden"><div class="testtop"><div><p class="eyebrow">CONTROL ROOM</p><h1>Submissions</h1></div><button id="logoutBtn" class="secondary">Log out</button></div><p class="muted">Review written and recorded answers, assign marks, and publish results. Records are retained for approximately 3 hours.</p><div id="submissions" class="submission-list"></div></section>
+</main><footer>Calling Assistant Test Portal · Netlify + Supabase</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>

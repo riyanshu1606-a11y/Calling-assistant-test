@@ -1,0 +1,5 @@
+// Copy this file to config.js and paste your Supabase project details.
+window.TEST_CONFIG = {
+  supabaseUrl: 'https://YOUR-PROJECT.supabase.co',
+  supabaseAnonKey: 'YOUR_SUPABASE_ANON_KEY'
+};
